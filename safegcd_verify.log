@@ -1,0 +1,7 @@
+verify_safegcd_bound: OK (b=521, exact rational hull alpha=1481/2000, |P+1/2|=34, |P-1/2|=32)
+  Half-delta bound (in-repo hull): <= 1203 divsteps (square <= 1203; genproofhd.md formula = 1201; edge-case max observed = 1057)
+  P521_MODINV64_CT_ITERS=22 -> 1298 divsteps (+95 over 1203, +97 over 1201)
+  P521_MODINV32_CT_ITERS=43 -> 1290 divsteps (+87 over 1203, +89 over 1201)
+  Variable-time MAX_ITERS (Bernstein-Yang Theorem 11.2 full-delta bound <= 1505): modinv64=28 (1736 total / 1674 pre-check), modinv32=55 (1650 total / 1620 pre-check)
+VERIFY_EXIT=0
+gcc (Debian 14.2.0-19) 14.2.0
